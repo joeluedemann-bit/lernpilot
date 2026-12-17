@@ -1,0 +1,5 @@
+<!DOCTYPE html><meta charset="utf-8"><title>relay</title><body>relay<script>
+const names=["iphone69-1-pruefungen.jpg","iphone69-2-lernplan.jpg","iphone69-3-test.jpg","iphone69-4-unterlagen.jpg","iphone69-5-widget.jpg","ipad13-1-pruefungen.jpg","ipad13-2-lernplan.jpg","ipad13-3-test.jpg","ipad13-4-unterlagen.jpg"];
+(async()=>{const files=[];for(const n of names){const r=await fetch(n,{cache:"no-store"});files.push({name:n,blob:await r.blob()});}
+window.opener&&window.opener.postMessage({lkShots:files},"https://appstoreconnect.apple.com");document.body.textContent="gesendet: "+files.length;})();
+</script></body>
